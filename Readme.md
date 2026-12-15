@@ -96,6 +96,12 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Video explainer
+
+[Download the 30-second Faster Diffusion explainer](Faster-Diffusion-Explainer.mp4). It illustrates encoder feature reuse and shows the measured scheduler timings.
+
+Music by [Sascha Ende](https://ende.app/) from *Happy Beats / Business Moves Vol. 9*, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The excerpt was trimmed and faded.
+
 ## Results
 
 ### Quantitative Results (Stable Diffusion v1.5)
